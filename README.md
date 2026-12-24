@@ -1,7 +1,7 @@
-# ningxin
+# doris
 Data Science Master @ HK | Aspiring LLM Agent Engineer | Python, LangChain, RAG
 
-### Hi there , I'm Ningxin
+### Hi there , I'm doris
 
 - 🎓 Currently pursuing a Master's degree in Data Science in Hong Kong.
 - 🎯 Target: LLM Application / Agent Development Engineer.
